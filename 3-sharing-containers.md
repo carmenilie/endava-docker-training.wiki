@@ -11,7 +11,8 @@ To add a tag to the Docker Image, you could use:
 `	$ docker tag my-python-app my-username/my-python-app:latest `
 
 > LATER EDIT:
-> I used instead docker tag my-python-app carmenilie/my-python-app:myfirstapp.
+> I used instead 
+> ` $ docker tag my-python-app carmenilie/my-python-app:myfirstapp `
 
 `myfirstapp` is the tag used when running the `docker build` commands in the previous section.
 `my-username` is my username at dockerhub, and also my namespace for all my images.
